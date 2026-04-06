@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/chatbot.js"></script>
+    <title>All Products - V-Sport Hub</title>
+</head>
+
+<body>
+    <div class="sticky-top">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="color: white; text-decoration: none;">V-Sport Hub</a></div>
+
+            <div class="search-box">
+                <input id="search" class="search" placeholder="Search (e.g. 'shoes', 'blog')..."
+                    onkeyup="searchProduct()">
+            </div>
+
+            <div class="header-icons">
+                <a href="wishlist.html" id="wishlist-link">Wishlist ❤️</a> <span id="user-info">
+                    <a href="login.html">Sign In</a>
+                </span>
+                <a href="cart.html">Cart 🛒</a>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <ul>
+                <li class="dropdown">
+                    <a href="#">Categories ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="all-products.html">All Products</a>
+                        <a href="men.html">Men's Collection</a>
+                        <a href="women.html">Women's Collection</a>
+                        <a href="footwear.html">Shoes</a>
+                        <a href="apparel.html">Apparel</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="product-page-layout">
+        <aside class="sidebar">
+            <h3>Shop By Category</h3>
+            <ul>
+                <li><a href="all-products.html"><b>All Products</b></a></li>
+                <li><a href="men.html">Men's Collection</a></li>
+                <li><a href="women.html">Women's Collection</a></li>
+                <li><a href="footwear.html">Premium Footwear</a></li>
+                <li><a href="apparel.html">Sport Apparel</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="category-header">
+                <h1>All Products (17)</h1>
+                <div class="filters">
+                    <span>Sort By ▾</span>
+                </div>
+            </div>
+
+            <div class="nike-grid">
+                <div class="product-card hot">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(102, 'Adidas Ultraboost 22 (Men)', 3200000, 'images/Adidas Ultraboost 22.webp')">❤️</button>
+                    <div class="badge">SALE -20%</div>
+                    <img src="images/Adidas Ultraboost 22.webp" alt="Ultraboost">
+                    <h3>Adidas Ultraboost 22 (Men)</h3>
+                    <p class="price"><span class="old-price">4,000,000đ</span> 3,200,000đ</p>
+                    <button
+                        onclick="addToCart(102, 'Adidas Ultraboost', 3200000, 'images/Adidas Ultraboost 22.webp')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card hot">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(103, 'Puma Deviate Nitro (Men & Women)', 2975000, 'images/Puma Deviate Nitro.avif')">❤️</button>
+                    <div class="badge">SALE -15%</div>
+                    <img src="images/Puma Deviate Nitro.avif" alt="Puma">
+                    <h3>Puma Deviate Nitro (Men & Women)</h3>
+                    <p class="price"><span class="old-price">3,500,000đ</span> 2,975,000đ</p>
+                    <button
+                        onclick="addToCart(103, 'Puma Deviate Nitro', 2975000, 'images/Puma Deviate Nitro.avif')">Add to
+                        Cart</button>
+                </div>
+                <div class="product-card hot">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(104, 'Nike Metcon 8 (Men)', 2850000, 'images/Nike Metcon 8.jfif')">❤️</button>
+                    <div class="badge">SALE -25%</div>
+                    <img src="images/Nike Metcon 8.jfif" alt="Metcon">
+                    <h3>Nike Metcon 8 (Men)</h3>
+                    <p class="price"><span class="old-price">3,800,000đ</span> 2,850,000đ</p>
+                    <button onclick="addToCart(104, 'Nike Metcon 8', 2850000, 'images/Nike Metcon 8.jfif')">Add to
+                        Cart</button>
+                </div>
+                <div class="product-card hot">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(105, 'Asics Gel-Kayano 29 (Men)', 3780000, 'images/Asics Gel-Kayano 29.jfif')">❤️</button>
+                    <div class="badge">SALE -10%</div>
+                    <img src="images/Asics Gel-Kayano 29.jfif" alt="Asics">
+                    <h3>Asics Gel-Kayano 29 (Men)</h3>
+                    <p class="price"><span class="old-price">4,200,000đ</span> 3,780,000đ</p>
+                    <button
+                        onclick="addToCart(105, 'Asics Gel-Kayano 29', 3780000, 'images/Asics Gel-Kayano 29.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card men">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(110, 'Air Jordan 1 Low Bred Toe (Men)', 3200000, 'images/Air Jordan 1 Low Bred Toe.jpg')">❤️</button>
+                    <img src="images/Air Jordan 1 Low Bred Toe.jpg" alt="Air Jordan 1">
+                    <h3>Air Jordan 1 Low 'Bred Toe' (Men)</h3>
+                    <p class="price">3,200,000đ</p>
+                    <button
+                        onclick="addToCart(1, 'Air Jordan 1 Low', 3200000, 'images/Air Jordan 1 Low Bred Toe.jpg')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(106, 'Nike Air Force 1 07 White (Women)', 2900000, 'images/Nike Air Force 1 07 White.webp')">❤️</button>
+                    <img src="images/Nike Air Force 1 07 White.webp" alt="Nike Air Force 1">
+                    <h3>Nike Air Force 1 '07 White (Women)</h3>
+                    <p class="price">2,900,000đ</p>
+                    <button
+                        onclick="addToCart(103, 'Nike Air Force 1', 2900000, 'images/Nike Air Force 1 07 White.webp')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(107, 'Adidas Stan Smith Classic (Women)', 2500000, 'images/Adidas Stan Smith Classic.jfif')">❤️</button>
+                    <img src="images/Adidas Stan Smith Classic.jfif" alt="Adidas Stan Smith">
+                    <h3>Adidas Stan Smith Classic (Women)</h3>
+                    <p class="price">2,500,000đ</p>
+                    <button
+                        onclick="addToCart(104, 'Adidas Stan Smith', 2500000, 'images/Adidas Stan Smith Classic.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(108, 'Converse Chuck 70 Vintage (Men & Women)', 2000000, 'images/Converse Chuck 70 Vintage.jfif')">❤️</button>
+                    <img src="images/Converse Chuck 70 Vintage.jfif" alt="Converse Chuck 70">
+                    <h3>Converse Chuck 70 Vintage (Men & Women)</h3>
+                    <p class="price">2,000,000đ</p>
+                    <button
+                        onclick="addToCart(105, 'Converse Chuck 70', 2000000, 'images/Converse Chuck 70 Vintage.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(109, 'Vans Old Skool Core Classics (Men & Women)', 1850000, 'images/Vans Old Skool Core Classics.jfif')">❤️</button>
+                    <img src="images/Vans Old Skool Core Classics.jfif" alt="Vans Old Skool">
+                    <h3>Vans Old Skool Core Classics (Men & Women)</h3>
+                    <p class="price">1,850,000đ</p>
+                    <button
+                        onclick="addToCart(106, 'Vans Old Skool', 1850000, 'images/Vans Old Skool Core Classics.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card shoes">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(111, 'Adidas NMD R1 Black Reflective (Men)', 2800000, 'images/Adidas NMD R1 Black Reflective.jfif')">❤️</button>
+                    <img src="images/Adidas NMD R1 Black Reflective.jfif" alt="Adidas NMD">
+                    <h3>Adidas NMD R1 'Black Reflective' (Men)</h3>
+                    <p class="price">2,800,000đ</p>
+                    <button
+                        onclick="addToCart(2, 'Adidas NMD R1', 2800000, 'images/Adidas NMD R1 Black Reflective.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card shoes">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(112, 'Nike Air Zoom Pegasus 39 (Men & Women)', 3400000, 'images/Nike Air Zoom Pegasus 39.jfif')">❤️</button>
+                    <img src="images/Nike Air Zoom Pegasus 39.jfif" alt="Nike Pegasus">
+                    <h3>Nike Air Zoom Pegasus 39 (Men & Women)</h3>
+                    <p class="price">3,400,000đ</p>
+                    <button
+                        onclick="addToCart(5, 'Nike Pegasus 39', 3400000, 'images/Nike Air Zoom Pegasus 39.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card shoes">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(113, 'Adidas Forum Low Blue (Women)', 2600000, 'images/Adidas Forum Low Blue.jfif')">❤️</button>
+                    <img src="images/Adidas Forum Low Blue.jfif" alt="Adidas Forum">
+                    <h3>Adidas Forum Low Blue (Women)</h3>
+                    <p class="price">2,600,000đ</p>
+                    <button onclick="addToCart(6, 'Adidas Forum Low', 2600000, 'images/Adidas Forum Low Blue.jfif')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card shirt">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(101, 'Nike Tech Fleece (Men & Women)', 1400000, 'images/Nike Tech Fleece.jfif')">❤️</button>
+                    <div class="badge">SALE -30%</div>
+                    <img src="images/Nike Tech Fleece.jfif" alt="Nike Tech">
+                    <h3>Nike Tech Fleece (Men & Women)</h3>
+                    <p class="price"><span class="old-price">2,000,000đ</span> 1,400,000đ</p>
+                    <button onclick="addToCart(101, 'Nike Tech Fleece', 1400000, 'images/Nike Tech Fleece.jfif')">Add to
+                        Cart</button>
+                </div>
+                <div class="product-card shirt">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(114, 'Nike Sportswear Club Fleece (Men)', 1800000, 'images/Nike Sportswear Club Fleece.jfif')">❤️</button>
+                    <img src="images/Nike Sportswear Club Fleece.jfif" alt="Nike Hoodie">
+                    <h3>Nike Sportswear Club Fleece (Men)</h3>
+                    <p class="price">1,800,000đ</p>
+                    <button
+                        onclick="addToCart(3, 'Nike Hoodie', 1800000, 'images/Nike Sportswear Club Fleece.jfif')">Add to
+                        Cart</button>
+                </div>
+                <div class="product-card shirt">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(115, 'Adidas Tiro Track Pants (Men)', 950000, 'images/Adidas Tiro Track Pants.jfif')">❤️</button>
+                    <img src="images/Adidas Tiro Track Pants.jfif" alt="Adidas Pants">
+                    <h3>Adidas Tiro Track Pants (Men)</h3>
+                    <p class="price">950,000đ</p>
+                    <button onclick="addToCart(4, 'Adidas Pants', 950000, 'images/Adidas Tiro Track Pants.jfif')">Add to
+                        Cart</button>
+                </div>
+                <div class="product-card shirt">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(116, 'Nike Dri-FIT Academy Tee (Men)', 750000, 'images/Nike Dri-FIT Academy Tee.webp')">❤️</button>
+                    <img src="images/Nike Dri-FIT Academy Tee.webp" alt="Nike Dri-FIT">
+                    <h3>Nike Dri-FIT Academy Tee (Men)</h3>
+                    <p class="price">750,000đ</p>
+                    <button
+                        onclick="addToCart(7, 'Nike Dri-FIT Tee', 750000, 'images/Nike Dri-FIT Academy Tee.webp')">Add
+                        to Cart</button>
+                </div>
+                <div class="product-card shirt">
+                    <button class="wishlist-btn"
+                        onclick="toggleWishlist(117, 'Adidas Essentials Windbreaker (men & Women)', 1200000, 'images/Adidas Essentials Windbreaker.jfif')">❤️</button>
+                    <img src="images/Adidas Essentials Windbreaker.jfif" alt="Adidas Jacket">
+                    <h3>Adidas Essentials Windbreaker (Men & Women)</h3>
+                    <p class="price">1,200,000đ</p>
+                    <button
+                        onclick="addToCart(8, 'Adidas Windbreaker', 1200000, 'images/Adidas Essentials Windbreaker.jfif')">Add
+                        to Cart</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-wrapper">
+        <!-- Icon nổi -->
+        <div id="chatbot-icon" onclick="toggleChat()">
+            <img src="https://cdn-icons-png.flaticon.com/512/8943/8943377.png" alt="Chat">
+        </div>
+
+        <!-- Cửa sổ Chat -->
+        <div id="chat-window" class="hidden">
+            <div id="chat-header">
+                <span>V-Sport Assistant 🤖</span>
+                <button onclick="toggleChat()">×</button>
+            </div>
+            <div id="chat-body">
+                <div class="bot-msg">Hi! I'm V-Sport Bot. How can I help you today?</div>
+            </div>
+            <div id="chat-footer">
+                <input type="text" id="chat-input" placeholder="Type a message..."
+                    onkeydown="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>V-SPORT HUB</h4>
+                <p>Your premium destination for high-performance sportswear. We bring you the latest from top global
+                    brands.</p>
+                <p>Location: BTEC College Campus, VN</p>
+            </div>
+            <div class="footer-section">
+                <h4>CUSTOMER SUPPORT</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Warranty Policy</a></li>
+                    <li><a href="contact.html">Shipping & Returns</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CATEGORIES</h4>
+                <ul>
+                    <li><a href="men.html">Men's Collection</a></li>
+                    <li><a href="women.html">Women's Collection</a></li>
+                    <li><a href="footwear.html">Shoes</a></li>
+                    <li><a href="apparel.html">Apparel</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/nike">Facebook</a> | <a
+                        href="https://www.instagram.com/adidas/">Instagram</a> | <a
+                        href="https://x.com/PUMA">Twitter</a>
+                </div>
+                <div style="margin-top: 20px;">
+                    <h4>NEWSLETTER</h4>
+                    <input type="email" placeholder="Your email..." style="padding: 5px; width: 80%;">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 V-Sport Hub</p>
+        </div>
+    </footer>
+</body>
+
+</html>

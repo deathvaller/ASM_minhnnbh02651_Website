@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - V-Sport Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/chatbot.js"></script>
+</head>
+
+<body>
+    <div class="sticky-top">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="color: white; text-decoration: none;">V-Sport Hub</a></div>
+
+            <div class="search-box">
+                <input id="search" class="search" placeholder="Search (e.g. 'shoes', 'blog')..."
+                    onkeyup="searchProduct()">
+            </div>
+
+            <div class="header-icons">
+                <a href="wishlist.html" id="wishlist-link">Wishlist ❤️</a> <span id="user-info">
+                    <a href="profile.html">Profile</a>
+                </span>
+                <a href="cart.html">Cart 🛒</a>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <ul>
+                <li class="dropdown">
+                    <a href="#">Categories ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="all-products.html">All Products</a>
+                        <a href="men.html">Men's Collection</a>
+                        <a href="women.html">Women's Collection</a>
+                        <a href="footwear.html">Shoes</a>
+                        <a href="apparel.html">Apparel</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="container"
+            style="max-width: 800px; margin-top: 50px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h1 style="border-bottom: 2px solid #333; padding-bottom: 10px;">My Account</h1>
+
+            <div class="profile-details" style="display: flex; gap: 30px; margin-top: 20px;">
+                <div class="profile-avatar">
+                    <img src="https://ui-avatars.com/api/?name=User&size=150&background=0D8ABC&color=fff"
+                        id="profile-img" style="border-radius: 50%;">
+                </div>
+                <div class="profile-info" style="flex: 1;">
+                    <p><strong>Username:</strong> <span id="display-username">Loading...</span></p>
+                    <p><strong>Member Status:</strong> <span style="color: #28a745;">Premium Member</span></p>
+                    <p><strong>Recent Orders:</strong> 0 orders</p>
+
+                    <div style="
+    margin-top: 30px; 
+    display: flex; 
+    gap: 15px; 
+    width: 100%; 
+    max-width: 500px; 
+    align-items: stretch; 
+    line-height: normal;
+">
+
+                        <a href="edit-profile.html" style="
+        flex: 1; 
+        height: 45px; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        background: #111; 
+        color: white; 
+        text-decoration: none; 
+        border-radius: 6px; 
+        font-weight: bold; 
+        font-size: 14px;
+        box-sizing: border-box;
+        border: none;
+    ">
+                            Edit Profile
+                        </a>
+
+                        <button onclick="logout()" style="
+        flex: 1; 
+        height: 45px; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        background: #111; 
+        color: white; 
+        border: none; 
+        border-radius: 6px; 
+        font-weight: bold; 
+        font-size: 14px; 
+        cursor: pointer;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: inherit;
+    ">
+                            Sign Out
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/main.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const currentUser = localStorage.getItem('currentUserName');
+                if (!currentUser) {
+                    alert("Please login to view this page.");
+                    window.location.href = "login.html";
+                    return;
+                }
+
+                document.getElementById('display-username').innerText = currentUser;
+                // Cập nhật ảnh đại diện dựa trên tên
+                document.getElementById('profile-img').src = `https://ui-avatars.com/api/?name=${currentUser}&size=150&background=random`;
+            });
+        </script>
+
+        <!-- Chatbot Widget -->
+        <div id="chatbot-wrapper">
+            <!-- Icon nổi -->
+            <div id="chatbot-icon" onclick="toggleChat()">
+                <img src="https://cdn-icons-png.flaticon.com/512/8943/8943377.png" alt="Chat">
+            </div>
+
+            <!-- Cửa sổ Chat -->
+            <div id="chat-window" class="hidden">
+                <div id="chat-header">
+                    <span>V-Sport Assistant 🤖</span>
+                    <button onclick="toggleChat()">×</button>
+                </div>
+                <div id="chat-body">
+                    <div class="bot-msg">Hi! I'm V-Sport Bot. How can I help you today?</div>
+                </div>
+                <div id="chat-footer">
+                    <input type="text" id="chat-input" placeholder="Type a message..."
+                        onkeydown="if(event.key==='Enter') sendMessage()">
+                    <button onclick="sendMessage()">➤</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h4>V-SPORT HUB</h4>
+                    <p>Your premium destination for high-performance sportswear. We bring you the latest from top global
+                        brands.</p>
+                    <p>Location: BTEC College Campus, VN</p>
+                </div>
+                <div class="footer-section">
+                    <h4>CUSTOMER SUPPORT</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Warranty Policy</a></li>
+                        <li><a href="contact.html">Shipping & Returns</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>CATEGORIES</h4>
+                    <ul>
+                        <li><a href="men.html">Men's Collection</a></li>
+                        <li><a href="women.html">Women's Collection</a></li>
+                        <li><a href="footwear.html">Shoes</a></li>
+                        <li><a href="apparel.html">Apparel</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>FOLLOW US</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/nike">Facebook</a> | <a
+                            href="https://www.instagram.com/adidas/">Instagram</a> | <a
+                            href="https://x.com/PUMA">Twitter</a>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <h4>NEWSLETTER</h4>
+                        <input type="email" placeholder="Your email..." style="padding: 5px; width: 80%;">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 V-Sport Hub</p>
+            </div>
+        </footer>
+</body>
+
+</html>

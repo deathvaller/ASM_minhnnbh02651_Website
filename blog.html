@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Community - V-Sport Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/chatbot.js"></script>
+</head>
+
+<body>
+    <div class="sticky-top">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="color: white; text-decoration: none;">V-Sport Hub</a></div>
+            <div class="search-box">
+                <input id="search" class="search" placeholder="Search (e.g. 'shoes', 'blog')..."
+                    onkeyup="searchProduct()">
+            </div>
+            <div class="header-icons">
+                <a href="wishlist.html" id="wishlist-link">Wishlist ❤️</a>
+                <span id="user-info"><a href="login.html">Sign In</a></span>
+                <a href="cart.html">Cart 🛒</a>
+            </div>
+        </header>
+        <nav class="nav">
+            <ul>
+                <li class="dropdown">
+                    <a href="#">Categories ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="all-products.html">All Products</a>
+                        <a href="men.html">Men's Collection</a>
+                        <a href="women.html">Women's Collection</a>
+                        <a href="footwear.html">Shoes</a>
+                        <a href="apparel.html">Apparel</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <section class="about-hero"
+        style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+        <div class="hero-content">
+            <h1>V-SPORT JOURNAL</h1>
+            <p>Your daily dose of inspiration, health, and athletic style.</p>
+        </div>
+    </section>
+
+    <div class="container-fluid py-5">
+        <div class="nike-grid">
+
+            <article class="blog-card"
+                style="background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                <img src="images/Adidas Ultraboost 22.webp" alt="Running"
+                    style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <span
+                        style="color: #e74c3c; font-weight: bold; font-size: 12px; text-transform: uppercase;">Performance</span>
+                    <h3 style="margin: 10px 0;">5 Tips to Improve Your 5K Run Time</h3>
+                    <p style="color: #666; font-size: 14px; margin-bottom: 20px;">Learn how to pace yourself and choose
+                        the right footwear like the Ultraboost to smash your personal best.</p>
+                    <a href="#"
+                        style="color: #111; font-weight: bold; text-decoration: none; border-bottom: 2px solid #111;">Read
+                        More</a>
+                </div>
+            </article>
+
+            <article class="blog-card"
+                style="background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                <img src="images/Nike Tech Fleece.jfif" alt="Style"
+                    style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <span
+                        style="color: #e74c3c; font-weight: bold; font-size: 12px; text-transform: uppercase;">Lifestyle</span>
+                    <h3 style="margin: 10px 0;">Style Guide: Tech Fleece on the Street</h3>
+                    <p style="color: #666; font-size: 14px; margin-bottom: 20px;">Master the art of sport-luxe. How to
+                        pair your Nike Tech Fleece with everyday outfits.</p>
+                    <a href="#"
+                        style="color: #111; font-weight: bold; text-decoration: none; border-bottom: 2px solid #111;">Read
+                        More</a>
+                </div>
+            </article>
+
+            <article class="blog-card"
+                style="background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                <img src="images/Nike Metcon 8.jfif" alt="Training"
+                    style="width: 100%; height: 200px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <span
+                        style="color: #e74c3c; font-weight: bold; font-size: 12px; text-transform: uppercase;">Training</span>
+                    <h3 style="margin: 10px 0;">Stability vs. Cushion: Choosing Gym Shoes</h3>
+                    <p style="color: #666; font-size: 14px; margin-bottom: 20px;">Why the Metcon 8 is the king of
+                        CrossFit and why your running shoes might be hurting your lifts.</p>
+                    <a href="#"
+                        style="color: #111; font-weight: bold; text-decoration: none; border-bottom: 2px solid #111;">Read
+                        More</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-wrapper">
+        <!-- Icon nổi -->
+        <div id="chatbot-icon" onclick="toggleChat()">
+            <img src="https://cdn-icons-png.flaticon.com/512/8943/8943377.png" alt="Chat">
+        </div>
+
+        <!-- Cửa sổ Chat -->
+        <div id="chat-window" class="hidden">
+            <div id="chat-header">
+                <span>V-Sport Assistant 🤖</span>
+                <button onclick="toggleChat()">×</button>
+            </div>
+            <div id="chat-body">
+                <div class="bot-msg">Hi! I'm V-Sport Bot. How can I help you today?</div>
+            </div>
+            <div id="chat-footer">
+                <input type="text" id="chat-input" placeholder="Type a message..."
+                    onkeydown="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>V-SPORT HUB</h4>
+                <p>Your premium destination for high-performance sportswear. We bring you the latest from top global
+                    brands.</p>
+                <p>Location: BTEC College Campus, VN</p>
+            </div>
+            <div class="footer-section">
+                <h4>CUSTOMER SUPPORT</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Warranty Policy</a></li>
+                    <li><a href="contact.html">Shipping & Returns</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CATEGORIES</h4>
+                <ul>
+                    <li><a href="men.html">Men's Collection</a></li>
+                    <li><a href="women.html">Women's Collection</a></li>
+                    <li><a href="footwear.html">Shoes</a></li>
+                    <li><a href="apparel.html">Apparel</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/nike">Facebook</a> | <a
+                        href="https://www.instagram.com/adidas/">Instagram</a> | <a
+                        href="https://x.com/PUMA">Twitter</a>
+                </div>
+                <div style="margin-top: 20px;">
+                    <h4>NEWSLETTER</h4>
+                    <input type="email" placeholder="Your email..." style="padding: 5px; width: 80%;">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 V-Sport Hub</p>
+        </div>
+    </footer>
+</body>
+
+</html>

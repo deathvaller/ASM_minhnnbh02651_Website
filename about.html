@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - V-Sport Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</head>
+
+<body>
+    <div class="sticky-top">
+        <header class="header">
+            <div class="logo"><a href="index.html" style="color: white; text-decoration: none;">V-Sport Hub</a></div>
+
+            <div class="search-box">
+                <input id="search" class="search" placeholder="Search (e.g. 'shoes', 'blog')..."
+                    onkeyup="searchProduct()">
+            </div>
+
+            <div class="header-icons">
+                <a href="wishlist.html" id="wishlist-link">Wishlist ❤️</a> <span id="user-info">
+                    <a href="login.html">Sign In</a>
+                </span>
+                <a href="cart.html">Cart 🛒</a>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <ul>
+                <li class="dropdown">
+                    <a href="#">Categories ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="all-products.html">All Products</a>
+                        <a href="men.html">Men's Collection</a>
+                        <a href="women.html">Women's Collection</a>
+                        <a href="footwear.html">Shoes</a>
+                        <a href="apparel.html">Apparel</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <section class="about-hero">
+        <div class="hero-content">
+            <h1>OUR STORY</h1>
+            <p>Empowering athletes through premium innovation and style.</p>
+        </div>
+    </section>
+
+    <div class="container-fluid py-5">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">Welcome to V-Sport Hub</h2>
+                <p>Born at the heart of the <strong>BTEC College Campus</strong>, V-Sport Hub began with a simple
+                    vision: to provide students and professional athletes with high-performance gear that blends
+                    cutting-edge technology with street-ready style.</p>
+                <p>Inspired by the relentless innovation of <strong>Nike</strong> and the timeless heritage of
+                    <strong>Adidas</strong>, we curate a premium collection that meets the rigorous demands of modern
+                    sport.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Authentic Brands</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>2026</h3>
+                        <p>Est. Year</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Happy Athletes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/Nike Metcon 8.jfif" alt="V-Sport Hub Gear">
+            </div>
+        </div>
+
+        <div class="mission-vision py-5">
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>To deliver excellence in every stitch, ensuring that every athlete—from beginner to pro—has access to
+                    the best equipment to reach their full potential.</p>
+            </div>
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>To become Vietnam's leading destination for premium sportswear, fostering a community where passion
+                    for sport and fashion collide.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-wrapper">
+        <!-- Icon nổi -->
+        <div id="chatbot-icon" onclick="toggleChat()">
+            <img src="https://cdn-icons-png.flaticon.com/512/8943/8943377.png" alt="Chat">
+        </div>
+
+        <!-- Cửa sổ Chat -->
+        <div id="chat-window" class="hidden">
+            <div id="chat-header">
+                <span>V-Sport Assistant 🤖</span>
+                <button onclick="toggleChat()">×</button>
+            </div>
+            <div id="chat-body">
+                <div class="bot-msg">Hi! I'm V-Sport Bot. How can I help you today?</div>
+            </div>
+            <div id="chat-footer">
+                <input type="text" id="chat-input" placeholder="Type a message..."
+                    onkeydown="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>V-SPORT HUB</h4>
+                <p>Your premium destination for high-performance sportswear. We bring you the latest from top global
+                    brands.</p>
+                <p>Location: BTEC College Campus, VN</p>
+            </div>
+            <div class="footer-section">
+                <h4>CUSTOMER SUPPORT</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Warranty Policy</a></li>
+                    <li><a href="contact.html">Shipping & Returns</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CATEGORIES</h4>
+                <ul>
+                    <li><a href="men.html">Men's Collection</a></li>
+                    <li><a href="women.html">Women's Collection</a></li>
+                    <li><a href="footwear.html">Shoes</a></li>
+                    <li><a href="apparel.html">Apparel</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/nike">Facebook</a> | <a
+                        href="https://www.instagram.com/adidas/">Instagram</a> | <a
+                        href="https://x.com/PUMA">Twitter</a>
+                </div>
+                <div style="margin-top: 20px;">
+                    <h4>NEWSLETTER</h4>
+                    <input type="email" placeholder="Your email..." style="padding: 5px; width: 80%;">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 V-Sport Hub</p>
+        </div>
+    </footer>
+</body>
+
+</html>
